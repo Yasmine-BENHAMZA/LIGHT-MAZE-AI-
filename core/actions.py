@@ -1,4 +1,3 @@
-
 from enum import Enum
 
 
@@ -12,4 +11,4 @@ class Action(Enum):
         row, col = position
         dr, dc = self.value
 
-        return (row + dr, col + dc)
+        return row + dr, col + dc
